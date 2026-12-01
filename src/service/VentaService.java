@@ -6,11 +6,13 @@ import model.Venta;
 import repository.VentaRepository;
 import util.Console;
 import util.Validaciones;
+import java.util.logging.Logger;
 
 public class VentaService {
 
+    private static final Logger LOGGER = Logger.getLogger(VentaService.class.getName());
     private ClienteService clienteService;
-    private ProductoService productoService;
+    private final ProductoService productoService;
     private VentaRepository ventaRepo;
 
     private Venta ventaActual;
